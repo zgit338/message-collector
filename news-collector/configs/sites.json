@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "sites": [
+    {
+      "id": "xinhua",
+      "name": "新华网",
+      "enabled": true,
+      "base_url": "https://www.news.cn",
+      "encoding": "utf-8",
+      "channels": [
+        {
+          "id": "politics",
+          "name": "时政",
+          "enabled": true,
+          "list_url": "https://www.news.cn/politics/",
+          "list_selector": "ul li a",
+          "link_filter_keywords": ["news.cn/politics", "news.cn/leaders"],
+          "article": {
+            "title_selector": "h1, .title, div.title h1",
+            "author_selector": ".source, .author",
+            "date_selector": ".time, .date",
+            "source_selector": ".source",
+            "content_selector": "#detail, div.article, #articleContent"
+          }
+        },
+        {
+          "id": "international",
+          "name": "国际",
+          "enabled": true,
+          "list_url": "https://www.news.cn/world/",
+          "list_selector": "ul li a",
+          "link_filter_keywords": ["news.cn/world"],
+          "article": {
+            "title_selector": "h1, .title, div.title h1",
+            "author_selector": ".source, .author",
+            "date_selector": ".time, .date",
+            "source_selector": ".source",
+            "content_selector": "#detail, div.article, #articleContent"
+          }
+        },
+        {
+          "id": "society",
+          "name": "社会",
+          "enabled": true,
+          "list_url": "https://www.news.cn/society/",
+          "list_selector": "ul li a",
+          "link_filter_keywords": ["news.cn/society"],
+          "article": {
+            "title_selector": "h1, .title, div.title h1",
+            "author_selector": ".source, .author",
+            "date_selector": ".time, .date",
+            "source_selector": ".source",
+            "content_selector": "#detail, div.article, #articleContent"
+          }
+        }
+      ]
+    },
+    {
+      "id": "people-cn",
+      "name": "人民网",
+      "enabled": false,
+      "base_url": "http://www.people.com.cn",
+      "encoding": "gb2312",
+      "channels": [
+        {
+          "id": "international",
+          "name": "国际",
+          "enabled": true,
+          "list_url": "http://world.people.com.cn/",
+          "list_selector": "div.jsnew_line li a, div.hdNews a, div.p1_left a",
+          "link_filter_keywords": ["people.com.cn/n"],
+          "article": {
+            "title_selector": "h1.article_title, div.text_title h1, h1",
+            "author_selector": "div.article_info_author, p.author",
+            "date_selector": "div.article_info_date, span.time",
+            "source_selector": "div.article_info_source, span.source",
+            "content_selector": "div.rm_txt_con, div.article_content, #rwb_zw"
+          }
+        }
+      ]
+    }
+  ]
+}

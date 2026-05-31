@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "general": {
+    "language": "zh-CN",
+    "timezone": "Asia/Shanghai",
+    "export_format": "obsidian_markdown",
+    "export_directory": "D:/news-collector/data",
+    "log_level": "INFO",
+    "log_directory": "D:/news-collector/logs"
+  },
+  "crawler": {
+    "request_timeout": 15,
+    "retry_count": 3,
+    "retry_delay": 2,
+    "request_delay": 1.0,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "cache_enabled": true,
+    "cache_ttl": 3600,
+    "cache_directory": "D:/news-collector/cache",
+    "max_concurrent_requests": 3
+  },
+  "gui": {
+    "theme": "light",
+    "window_width": 1280,
+    "window_height": 800,
+    "font_size": 14,
+    "articles_per_page": 50
+  }
+}

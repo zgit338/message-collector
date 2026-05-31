@@ -1,0 +1,25 @@
+---
+title: "{{ title }}"
+author: "{{ author }}"
+date: "{{ date }}"
+source: "{{ source }}"
+url: "{{ url }}"
+site: "{{ site_name }}"
+channel: "{{ channel_name }}"
+scraped_at: "{{ scraped_at }}"
+tags:
+  - news
+  - "{{ channel_name }}"
+---
+
+# {{ title }}
+
+> **作者**: {{ author }} | **来源**: {{ source }} | **日期**: {{ date }}
+
+---
+
+{{ content }}
+
+---
+
+> [原文链接]({{ url }})

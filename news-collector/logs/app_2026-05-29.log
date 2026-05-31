@@ -1,0 +1,3 @@
+2026-05-29 13:20:18.256 | INFO     | __main__:main:22 - Application starting
+2026-05-29 13:20:18.345 | INFO     | app.services.config_service:load_settings:30 - Settings loaded from configs\settings.json
+2026-05-29 13:20:18.852 | INFO     | app.services.config_service:load_sites:49 - Sites config loaded: 2 sites

@@ -1,0 +1,15 @@
+2026-05-31 16:40:55.455 | INFO     | __main__:main:22 - Application starting
+2026-05-31 16:40:55.543 | INFO     | app.services.config_service:load_settings:30 - Settings loaded from configs\settings.json
+2026-05-31 16:40:55.648 | INFO     | app.services.config_service:load_sites:49 - Sites config loaded: 2 sites
+2026-05-31 16:41:01.700 | INFO     | __main__:main:22 - Application starting
+2026-05-31 16:41:01.779 | INFO     | app.services.config_service:load_settings:30 - Settings loaded from configs\settings.json
+2026-05-31 16:41:01.829 | INFO     | app.services.config_service:load_sites:49 - Sites config loaded: 2 sites
+2026-05-31 16:41:39.420 | INFO     | __main__:main:22 - Application starting
+2026-05-31 16:41:39.484 | INFO     | app.services.config_service:load_settings:30 - Settings loaded from configs\settings.json
+2026-05-31 16:41:39.533 | INFO     | app.services.config_service:load_sites:49 - Sites config loaded: 2 sites
+2026-05-31 16:52:47.216 | INFO     | __main__:main:22 - Application starting
+2026-05-31 16:52:47.291 | INFO     | app.services.config_service:load_settings:30 - Settings loaded from configs\settings.json
+2026-05-31 16:52:47.340 | INFO     | app.services.config_service:load_sites:49 - Sites config loaded: 2 sites
+2026-05-31 16:56:01.348 | INFO     | __main__:main:22 - Application starting
+2026-05-31 16:56:01.413 | INFO     | app.services.config_service:load_settings:30 - Settings loaded from configs\settings.json
+2026-05-31 16:56:01.461 | INFO     | app.services.config_service:load_sites:49 - Sites config loaded: 2 sites
